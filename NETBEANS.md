@@ -20,8 +20,9 @@
 **_5._** _Corroboramos que la ruta de instalación sea la misma a la de Java previamente instalado._
 ![image](https://user-images.githubusercontent.com/115649470/196279068-3d8b4f93-23ee-47ee-8eca-556c274d2270.png)
 
-**_5._** _Dar a "Instalar y una vez finalizado presionar "Finish"._
+**_6._** _Dar a "Instalar y una vez finalizado presionar "Finish"._
 ![image](https://user-images.githubusercontent.com/115649470/196279509-b5a91060-cf53-4e46-ab6f-253ed4c5e52e.png)
+
 
 
 
