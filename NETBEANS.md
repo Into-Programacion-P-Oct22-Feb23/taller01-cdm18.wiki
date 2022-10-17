@@ -1,3 +1,8 @@
+**Nombre del estudiante**: _CARLOS MEJIA_
+
+**Carrera**: Computación
+
+**Ciclo**: I
 
 
 
